@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Packages for publishers and subscribers, services, parameters and custom messages">
+	<meta name="author" content="">
+	<link rel="shortcut icon" href="/favicon.ico">
+
+	<title>ROS 2 Fundamentals in C++ and Python</title>
+
+	<!-- CSS -->
+	<!-- Bootstrap core CSS -->
+	<link href="/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+	<!-- Font Awesome CSS -->
+	<link href="/assets/css/all.css" rel="stylesheet" media="screen">
+
+	<!--[if lte IE 7]> 
+		<script src="/assets/js/icons-lte-ie7.js"></script>
+	<![endif]-->
+
+	<!-- Magnific-popup lightbox -->
+	<link href="/assets/css/magnific-popup.css" rel="stylesheet">
+
+	<!-- Owl Carousel -->
+	<link href="/assets/css/owl.theme.css" rel="stylesheet">
+	<link href="/assets/css/owl.carousel.css" rel="stylesheet">
+
+	<!-- Youtube background -->
+    <link rel="stylesheet" href="/assets/css/ytplayer.css">
+
+	<!-- Animate css -->
+	<link href="/assets/css/animate.css" rel="stylesheet">
+
+	<!-- Leaflet CSS (for open-source maps) -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
+	<!-- Custom styles CSS -->
+	<link href="/assets/css/style.css" rel="stylesheet" media="screen">
+</head>
+<body>
+
+	<!-- Preloader -->
+
+	<div id="loading">
+		<div id="loading-center">
+			<div id="loading-center-absolute">
+				<div class="box">
+				  <div class="blobs">
+				    <div class="blob"></div>
+				    <div class="blob"></div>
+				  </div>
+
+				  <svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+				    <defs>
+				      <filter id="goo">
+				        <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+				        <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
+				        <feBlend in="SourceGraphic" in2="goo" />
+				      </filter>
+				    </defs>
+				  </svg>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Navigation start -->
+
+<header class="header">
+
+	<nav class="navbar navbar-custom">
+
+		<div class="container">
+
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#custom-collapse">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a class="navbar-brand" href="/index.html">Rangel Alvarado</a>
+			</div>
+
+			<div class="collapse navbar-collapse" id="custom-collapse">
+				<ul class="nav navbar-nav navbar-right">
+					<li><a href="/#home">Home</a></li>
+					<li><a href="/#portfolio">Portfolio</a></li>
+					<li><a href="/blog.html">All Projects</a></li>
+					<li><a href="/#about">About</a></li>
+					<li><a href="/#contact">Contact</a></li>
+				</ul>
+			</div>
+
+		</div><!-- .container -->
+
+	</nav>
+
+</header>
+
+<!-- Navigation end -->
+
+<!-- Blog Detail Start -->
+
+<section class="blog-detail">
+	<div class="container">
+		<div class="blog-detail-banner wow fadeIn">
+			
+		</div>
+		<div class="blog-detail-contents no-banner wow fadeInUp">
+			<h2>ROS 2 Fundamentals in C++ and Python</h2>
+			<div class="blog-detail-about clearfix">
+				<div class="media pull-left">
+					<div class="media-left">
+						<img src="/assets/images/avatar.jpg" class="media-object" alt="avatar">
+					</div>
+					<div class="media-body">
+						<h4 class="media-heading">RANGEL ALVARADO</h4>
+						<p>January 5, 2024</p>
+					</div>
+				</div>
+				<div class="blog-detail-category pull-right">
+					<span>Robotics</span> <span>Software & Web</span> 
+				</div>
+			</div>
+			<div class="blog-detail-content">
+				<p><img src="/assets/projects/ros2-examples/code-figure.png" alt="ROS 2 Examples" /></p>
+
+<p><strong>GitHub Repository:</strong><br />
+<a href="https://github.com/issaiass/ros2_examples">ros2_examples</a></p>
+
+<h3 id="at-a-glance">At a Glance</h3>
+
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Problem</strong></td>
+      <td>Practise the core ROS 2 communication patterns</td>
+    </tr>
+    <tr>
+      <td><strong>Approach</strong></td>
+      <td>Packages for publishers and subscribers, services, parameters and custom messages</td>
+    </tr>
+    <tr>
+      <td><strong>Stack</strong></td>
+      <td>ROS 2, C++, Python</td>
+    </tr>
+    <tr>
+      <td><strong>Context</strong></td>
+      <td>Course exercises</td>
+    </tr>
+  </tbody>
+</table>
+
+<!--more-->
+
+<h3 id="brief-review">Brief Review</h3>
+
+<p>A workspace of small ROS 2 packages that cover the communication patterns every robot application is built from.</p>
+
+<p>Written mainly in C++ with Python packages alongside, it includes publishers and subscribers with built-in and custom messages, services that add integers, node parameters set from launch files and custom interface packages.</p>
+
+<h3 id="project-overview">Project Overview</h3>
+
+<p>The main parts of the project:</p>
+
+<ul>
+  <li><strong>cpp_pubsub</strong>: publishers and subscribers, including custom messages</li>
+  <li><strong>cpp_srv</strong>: add-two and add-three integer services with clients</li>
+  <li><strong>cpp_parameters</strong>: parameter node and launch file</li>
+  <li><strong>custom_interfaces and custom_msg_srv</strong>: message and service definitions</li>
+  <li><strong>my_cpp_pkg and my_py_pkg</strong>: package templates</li>
+</ul>
+
+<p>Repository layout of <code class="language-plaintext highlighter-rouge">ros2_examples</code>:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>src/
+    cpp_parameters/
+    cpp_pubsub/
+    cpp_srv/
+    custom_interfaces/
+    custom_msg_srv/
+    my_cpp_pkg/
+    ... 6 more
+.gitignore
+</code></pre></div></div>
+
+<h3 id="how-it-works">How It Works</h3>
+
+<p><img src="/assets/projects/ros2-examples/code-flow.gif" alt="Animated diagram" /></p>
+
+<ol>
+  <li><strong>Nodes</strong>: C++ and Python</li>
+  <li><strong>Topics</strong>: publish, subscribe</li>
+  <li><strong>Services</strong>: request, reply</li>
+  <li><strong>Parameters</strong>: launch files</li>
+  <li><strong>Interfaces</strong>: custom messages</li>
+</ol>
+
+<h3 id="using-the-package">Using the Package</h3>
+
+<p>Clone the repository and run it with:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone https://github.com/issaiass/ros2_examples.git
+<span class="nb">cd </span>ros2_examples
+colcon build
+<span class="nb">source install</span>/setup.bash
+</code></pre></div></div>
+
+<h3 id="best-practices">Best Practices</h3>
+
+<ul>
+  <li>Source the workspace in every new terminal</li>
+</ul>
+
+<h3 id="license">License</h3>
+
+<p>The repository does not include a license file. Contact the author before reusing the code.</p>
+
+			</div>
+			<div class="blog-detail-footer">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="blog-detail-tags">
+							<ul> 
+								
+								Tags: 
+								<li>
+									<a class="tags" href="/tags/index.html#ros-2">ros-2</a>
+								</li>
+								
+								<li>
+									<a class="tags" href="/tags/index.html#c%2B%2B">c++</a>
+								</li>
+								
+								<li>
+									<a class="tags" href="/tags/index.html#python">python</a>
+								</li>
+								
+
+								
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="blog-detail-sib">
+					<div class="row">
+						
+						<div class="col-md-6">
+							<a href="/ai/2023/11/05/build-your-own-custom-chatbot.html" class="blog-nav">
+								<span>Previous</span>
+								<p>Custom Knowledge-Base Chatbot with OpenAI Embeddings and Gradio</p>
+							</a>
+						</div>
+						
+
+						
+						<div class="col-md-6">
+							<a href="/robotics/2024/02/04/simplebot.html" class="blog-nav">
+								<span>Next</span>
+								<p>Simplebot – From Fusion 360 CAD to a ROS 2 Robot with LiDAR</p>
+							</a>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Blog Detail End -->
+
+<!-- Blog start -->
+
+<section id="blog" class="module module-gray blog">
+	<div class="container">
+
+		<div class="module-header">
+			<h2 class="module-title">Recent Blog
+				<span>Articles</span>
+			</h2>
+			<div class="module-line"></div>
+		</div>
+
+		<div class="row">
+
+        	
+				<div class="col-sm-4">
+					<a href="/ai/2026/12/25/ai-agent-with-tabpfn.html" class="blogList wow fadeInUp">
+						<div class="blogList-img">
+							
+								<img src="/assets/images/thumb-ai-agent-with-tabpfn.jpg" alt="Blog Desc">
+							
+							
+							<span>ai</span>
+							
+						</div>
+						<div class="blogList-desc">
+							<h3>Tabular Predictions with TabPFN – Classification, Regression and Forecasting</h3>
+							<div>Three notebooks apply TabPFN to public datasets: smoking status, concrete strength and monthly temperature</div>
+						</div>
+					</a>
+				</div>
+			
+				<div class="col-sm-4">
+					<a href="/ai/2026/12/16/qwen2-5-0-5b-abliteration.html" class="blogList wow fadeInUp">
+						<div class="blogList-img">
+							
+								<img src="/assets/images/thumb-qwen2-5-0-5b-abliteration.jpg" alt="Blog Desc">
+							
+							
+							<span>ai</span>
+							
+						</div>
+						<div class="blogList-desc">
+							<h3>Abliteration Study on Qwen2.5-0.5B with a Gradio Comparison</h3>
+							<div>The refusal direction is estimated from activations, removed from the weights and the original and edited models are compared side by side</div>
+						</div>
+					</a>
+				</div>
+			
+				<div class="col-sm-4">
+					<a href="/robotics/2026/12/03/turtlebot4-vla-object-finder.html" class="blogList wow fadeInUp">
+						<div class="blogList-img">
+							
+								<img src="/assets/images/thumb-turtlebot4-vla.jpg" alt="Blog Desc">
+							
+							
+							<span>robotics</span>
+							
+						</div>
+						<div class="blogList-desc">
+							<h3>TurtleBot 4 Object Finder – Plain-Language Missions with a Vision-Language Model</h3>
+							<div>Type a mission in a browser and a simulated TurtleBot 4 finds the object with a local vision-language model and drives to it with ROS 2 and Nav2.</div>
+						</div>
+					</a>
+				</div>
+			
+
+			<div class="col-sm-12">
+				<a class="blog-viewMore" href="/blog.html">VIEW MORE</a>
+			</div>
+
+		</div><!-- .row -->
+	</div><!-- .container -->
+</section>
+
+<!-- Blog end -->
+	
+	<!-- Footer start -->
+
+<footer id="footer">
+	<div class="container">
+		<div class="row">
+
+			<div class="col-sm-12">
+
+				<ul class="social-links">
+					
+						<li><a href="https://www.facebook.com/issaiass" class="wow fadeInUp"><i class="fab fa-facebook-f"></i></a></li>
+					
+					
+						<li><a href="https://twitter.com/daqsyspty" class="wow fadeInUp" data-wow-delay=".1s"><i class="fab fa-twitter"></i></a></li>
+					
+					
+						<li><a href="https://plus.google.com/+issaiass" class="wow fadeInUp" data-wow-delay=".2s"><i class="fab fa-google-plus-g"></i></a></li>
+					
+					
+						<li><a href="https://www.linkedin.com/in/riawe" class="wow fadeInUp" data-wow-delay=".3s"><i class="fab fa-linkedin-in"></i></a></li>
+					
+					
+						<li><a href="http://www.pinterest.com/" class="wow fadeInUp" data-wow-delay=".4s"><i class="fab fa-pinterest-p"></i></a></li>
+					
+					
+						<li><a href="http://www.instagram.com/issaiass_" class="wow fadeInUp" data-wow-delay=".4s"><i class="fab fa-instagram"></i></a></li>
+										
+				</ul>
+
+				<p class="copyright">
+					© 2024 Rangel Alvarado, All Rights Reserved.
+				</p>
+
+			</div>
+
+		</div><!-- .row -->
+	</div><!-- .container -->
+</footer>
+
+<!-- Footer end -->
+
+<!-- Scroll-up -->
+
+<div class="scroll-up">
+	<a id="scroll-up"><i class="fas fa-arrow-up"></i></a>
+</div>
+
+	<!-- Javascript files -->
+
+	<script src="/assets/js/jquery-1.11.1.min.js"></script>
+	<script src="/assets/bootstrap/js/bootstrap.min.js"></script>
+	<script src="/assets/js/jquery.magnific-popup.min.js"></script>
+	<script src="/assets/js/jquery.parallax-1.1.3.js"></script>
+	<script src="/assets/js/imagesloaded.pkgd.js"></script>
+	<script src="/assets/js/jquery.shuffle.min.js"></script>
+	<script src="/assets/js/owl.carousel.min.js"></script>
+	<script src="/assets/js/jquery.fitvids.js"></script>
+	<script src="/assets/js/jquery.sticky.js"></script>
+	<script src="/assets/js/smoothscroll.js"></script>
+	<script src="/assets/js/wow.min.js"></script>
+
+	<!-- Youtube background -->
+	<script src="/assets/js/jquery.mb.YTPlayer.js"></script> 
+
+	<!--PARTICLES ANIMATE JS-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particlesjs/2.2.3/particles.min.js"></script>  
+    <script src="/assets/js/particles.app.js"></script> 
+
+	<!-- Leaflet JS (open-source map library) -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+	<script src="/assets/js/map.js"></script>
+	<!-- Custom scripts -->
+	<script src="/assets/js/custom.js"></script>
+	<script src="/assets/js/custom-shuffle-init.js"></script>
+
+</body>
+</html>
