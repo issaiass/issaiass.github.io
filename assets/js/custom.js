@@ -15,12 +15,25 @@ $(window).load(function() {
 * Animated scrolling / Scroll Up
 /* ---------------------------------------------- */
 
-$('a[href*=#]').on("click", function(e){
-	var anchor = $(this);
+$('a[href^="#"]:not([data-toggle])').on("click", function(e){
+	var target = $($(this).attr('href'));
+	if (!target.length) { return; }
 	$('html, body').stop().animate({
-		scrollTop: $(anchor.attr('href')).offset().top
+		scrollTop: target.offset().top
 	}, 1000);
 	e.preventDefault();
+});
+
+/* Project Types menu: filter in place when the page has the filter */
+
+$('.type-link').on('click', function (e) {
+	var item = $('#filter li[data-group="' + $(this).attr('data-type') + '"]');
+	if (!item.length) { return; }
+	e.preventDefault();
+	item.trigger('click');
+	$('#custom-collapse.in').collapse('hide');
+	$(this).closest('.dropdown').removeClass('open');
+	$('html, body').stop().animate({ scrollTop: $('#filter').offset().top - 90 }, 800);
 });
 
 $("#scroll-up").click(function (e) {

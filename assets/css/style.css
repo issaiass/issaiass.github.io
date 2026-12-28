@@ -869,13 +869,13 @@ figure {
 	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fa1f55', endColorstr='#fd735a', GradientType=1 );
 	bottom: 8px;
 	left: 8px;
-	opacity: 0;
+	opacity: 1;
 	padding: 25px;
 	position: absolute;
 	right: 8px;
 	text-align: center;
 	top: 8px;
-	transform: scale(1.1);
+	transform: scale(.97);
 	transition: all 0.3s ease 0s;
 }
 
@@ -911,13 +911,11 @@ figure {
 	font-style: italic;
 }
 
-.list-items-container .list-item:hover figcaption {
-	opacity: 1;
-	-webkit-transform: scale(.97);
-	-moz-transform: scale(.97);
-	-ms-transform: scale(.97);
-	-o-transform: scale(.97);
-	transform: scale(.97);
+/* Titles show first; with a mouse, hovering reveals the image underneath */
+@media (hover: hover) {
+	.list-items-container .list-item:hover figcaption {
+		opacity: 0;
+	}
 }
 
 /* Ajax portfolio */
@@ -1737,3 +1735,17 @@ figure {
 }
 
 .blog-detail-contents.no-banner { margin-top: 40px; }
+
+/* Keep a long header title clear of the menu button and the content below */
+@media (max-width: 767px) {
+	.navbar-custom .navbar-brand {
+		font-size: 13px;
+		letter-spacing: 2px;
+		line-height: 18px;
+		height: auto;
+		min-height: 50px;
+		padding-top: 16px;
+		padding-bottom: 16px;
+		max-width: calc(100% - 70px);
+	}
+}

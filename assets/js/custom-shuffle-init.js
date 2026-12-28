@@ -21,6 +21,13 @@
 			delimeter: ' '
 		});
 
+		// Arriving from the Project Types menu (?type=...)
+		var type = (window.location.search.match(/[?&]type=([a-z-]+)/) || [])[1];
+		if (type && $('#filter li[data-group="' + type + '"]').length) {
+			$('#filter li[data-group="' + type + '"]').trigger('click');
+			$('html, body').scrollTop($('#filter').offset().top - 90);
+		}
+
 	};
 
 	return {

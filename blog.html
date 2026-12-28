@@ -91,6 +91,30 @@
 					<li><a href="/#home">Home</a></li>
 					<li><a href="/#portfolio">Portfolio</a></li>
 					<li><a href="/blog.html">All Projects</a></li>
+					<li class="dropdown">
+	<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Project Types <span class="caret"></span></a>
+	<ul class="dropdown-menu" role="menu">
+		<li><a class="type-link" data-type="all" href="/?type=all">All</a></li>
+		
+		<li><a class="type-link" data-type="robotics" href="/?type=robotics">Robotics</a></li>
+		
+		<li><a class="type-link" data-type="ai" href="/?type=ai">AI, ML, DS, NLP</a></li>
+		
+		<li><a class="type-link" data-type="ops" href="/?type=ops">AIOps, DevOps, LLMOps, MLOps</a></li>
+		
+		<li><a class="type-link" data-type="cv" href="/?type=cv">Computer Vision</a></li>
+		
+		<li><a class="type-link" data-type="embedded" href="/?type=embedded">Embedded Systems</a></li>
+		
+		<li><a class="type-link" data-type="physical-ai" href="/?type=physical-ai">Physical AI</a></li>
+		
+		<li><a class="type-link" data-type="rl" href="/?type=rl">Reinforcement Learning</a></li>
+		
+		<li><a class="type-link" data-type="software" href="/?type=software">Software & Web</a></li>
+		
+	</ul>
+</li>
+
 					<li><a href="/#about">About</a></li>
 					<li><a href="/#contact">Contact</a></li>
 				</ul>
@@ -155,34 +179,11 @@
 
 			
 
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2026/12/25/ai-agent-with-tabpfn.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-ai-agent-with-tabpfn.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Tabular Predictions with TabPFN – Classification, Regression and Forecasting</h3>
-						<div>Three notebooks apply TabPFN to public datasets: smoking status, concrete strength and monthly temperature</div>
-					</div>
-				</a>
-			</li>
+
 
 			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2026/12/16/qwen2-5-0-5b-abliteration.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-qwen2-5-0-5b-abliteration.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Abliteration Study on Qwen2.5-0.5B with a Gradio Comparison</h3>
-						<div>The refusal direction is estimated from activations, removed from the weights and the original and edited models are compared side by side</div>
-					</div>
-				</a>
-			</li>
-
+			
+			
 			
 
 			<li class="list-item" data-groups="all robotics ai ops cv physical-ai">
@@ -199,6 +200,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all ai robotics ops physical-ai">
 				<a href="/ai/2026/11/26/robotics-architecture-skills.html" class="blogList wow fadeInUp">
@@ -214,50 +217,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all software">
-				<a href="/software/2026/10/30/kc-midtrader-ninjatrader.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-kc-midtrader-ninjatrader.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>KC Mid Trader – Keltner Midline Order Indicator for NinjaTrader 8</h3>
-						<div>An indicator adds Buy and Sell controls to Chart Trader that attach orders to the Keltner midline, with tick offsets and tracking</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai software ops">
-				<a href="/ai/2026/10/09/stock-market-screener.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-stock-market-screener.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>AI Premarket Report with Two Claude Models</h3>
-						<div>A scanner builds one data packet; one model analyses, a second challenges it blind, then the views are merged and delivered</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all software">
-				<a href="/software/2026/10/09/ibkr-simple-trading-bot.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-ibkr-trading-bot.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>IBKR Trading Bot – Scheduled Paper Trading with a Web and Desktop Dashboard</h3>
-						<div>A paper-trading bot for Interactive Brokers that screens the S&P 500, applies entry filters, manages stops and reports through a dashboard and Telegram.</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all cv robotics physical-ai">
@@ -274,80 +234,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ops ai">
-				<a href="/ops/2026/09/15/databricksmlops.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-databricksmlops.jpg" alt="Blog Desc">
-						<span>ops</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>MLOps Pipeline on Databricks with MLflow and Unity Catalog</h3>
-						<div>scikit-learn and XGBoost models are registered in Unity Catalog and run by Lakeflow Jobs deployed with Asset Bundles</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai software ops">
-				<a href="/ai/2026/09/07/flashycardy.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-flashycardy.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>FlashyCardy – Flashcard Web App with AI Generation and Subscriptions</h3>
-						<div>A Next.js app with sign-in, a PostgreSQL database, paid plans and AI card generation, deployed on Vercel</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all software ops">
-				<a href="/software/2026/07/14/momentum-signal-trading.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-momentum-signal-trading.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Momentum ETF Rotation – Research, Backtest and Live Trading</h3>
-						<div>Ranks ETFs by trailing momentum, holds the top ones and rotates monthly, with circuit breakers, audit logs and an approval gate</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2026/01/06/neurosky.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/blog-neurosky.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Real-Time EEG Data Acquisition with NeuroSky LabVIEW Driver</h3>
-						<div>Comprehensive LabVIEW-based driver and application for real-time brain wave monitoring and EEG data acquisition using the NeuroSky Mindwave Mobile headset.</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv ops">
-				<a href="/cloud/2026/01/04/blip-redis.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/blog-banner-blip.jpg" alt="Blog Desc">
-						<span>cloud</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Image Captioning at Scale – Building Smart AI Inference with BLIP and Redis</h3>
-						<div>Discover how to build production-ready AI applications using image captioning, intelligent caching, and cloud deployment to create fast, efficient intelligent systems.</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics cv">
@@ -364,6 +251,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2025/04/27/slam-workshop.html" class="blogList wow fadeInUp">
@@ -379,20 +268,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ops software">
-				<a href="/ops/2025/01/20/aws-travel-static-webpage.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-aws-travel-static-webpage.jpg" alt="Blog Desc">
-						<span>ops</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Static Website on AWS with S3 and CloudFront</h3>
-						<div>Files are stored in an S3 bucket configured for web hosting and served through the CloudFront CDN</div>
-					</div>
-				</a>
-			</li>
-
+			
 			
 
 			<li class="list-item" data-groups="all robotics software">
@@ -409,35 +285,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai ops">
-				<a href="/ai/2024/09/22/starbucks-capstone-aws-ml-engineer.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-starbucks-capstone-aws-ml-engineer.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Predicting Customer Offer Events (Starbucks Capstone)</h3>
-						<div>Data preparation, an XGBoost baseline, a SageMaker tuning job and deployment</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ops ai">
-				<a href="/ops/2024/06/09/datasciencecontainer.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-datasciencecontainer.jpg" alt="Blog Desc">
-						<span>ops</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Reusable Data Science Container with Docker Compose</h3>
-						<div>A dev container built with Dockerfile or Docker Compose, with the common data science libraries</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -454,65 +302,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai software">
-				<a href="/ai/2024/05/10/homematch-personalizedrealstateagent.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-homematch-personalizedrealstateagent.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>HomeMatch – Personalized Real Estate Agent with LangChain</h3>
-						<div>Listings are generated and stored in a vector database, then retrieved and rewritten around the buyer's preferences</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2024/05/10/applylighweightfine-tunningtoafoundationmodel.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-applylighweightfine-tunningtoafoundationmodel.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>LoRA Fine-Tuning of GPT-2 for Sequence Classification</h3>
-						<div>Parameter-efficient fine-tuning with Hugging Face PEFT, comparing the model before and after</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv software">
-				<a href="/ai/2024/05/10/aiphotoeditingwithinpainting.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-aiphotoeditingwithinpainting.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>AI Photo Editing with Segment Anything and Inpainting</h3>
-						<div>The user clicks on the subject, Meta's SAM builds a mask and a text-guided inpainting model fills the rest</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai software">
-				<a href="/ai/2024/05/06/youtubetranscripttopresentation.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-youtubetranscripttopresentation.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>YouTube Transcript to Slide Deck with LangChain</h3>
-						<div>The transcript is processed by an OpenAI model through LangChain and written into slide templates</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -529,6 +319,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics software">
 				<a href="/robotics/2024/01/05/ros2-examples.html" class="blogList wow fadeInUp">
@@ -544,65 +336,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai software">
-				<a href="/ai/2023/11/05/build-your-own-custom-chatbot.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-build-your-own-custom-chatbot.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Custom Knowledge-Base Chatbot with OpenAI Embeddings and Gradio</h3>
-						<div>Rows of a NYC food-scrap drop-off dataset are embedded, the closest ones are retrieved and added to the prompt</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai ops cv">
-				<a href="/ai/2023/11/03/operationalizing-an-aws-ml-project.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-operationalizing-an-aws-ml-project.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Operationalizing an Image Classifier on AWS</h3>
-						<div>Tuned and trained on SageMaker and on EC2, invoked through Lambda, with attention to security and cost</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all software">
-				<a href="/software/2023/10/28/unscramble-computer-science-problems.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-unscramble-computer-science-problems.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Call and Text Data Problems with Big O Analysis</h3>
-						<div>Five Python tasks with a run-time analysis of each solution</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv ops">
-				<a href="/ai/2023/10/26/fingers-classification-aws-sagemaker.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-fingers-classification-aws-sagemaker.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Finger-Counting Classifier on AWS SageMaker</h3>
-						<div>VGG16 fine-tuned in PyTorch with hyperparameter tuning, profiling and debugging, then deployed to an endpoint</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all ops robotics">
@@ -619,6 +353,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2023/02/06/kr210-ros2.html" class="blogList wow fadeInUp">
@@ -634,20 +370,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2023/02/04/recommendersystem.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-recommendersystem.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Movie Recommender Data Preparation (Two-Tower)</h3>
-						<div>Feature engineering on MovieLens-style ratings, the first step towards a TensorFlow two-tower model</div>
-					</div>
-				</a>
-			</li>
-
+			
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -664,6 +387,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2022/12/05/unscentkalmanfilter-rb1.html" class="blogList wow fadeInUp">
@@ -678,6 +403,8 @@
 				</a>
 			</li>
 
+			
+			
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -694,6 +421,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2022/11/11/kinematics-rb1.html" class="blogList wow fadeInUp">
@@ -709,50 +438,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai cv ops">
-				<a href="/ai/2022/09/18/sagemaker-image-classifier.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-sagemaker-image-classifier.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Image Classification Workflow with SageMaker and Step Functions</h3>
-						<div>A classifier is deployed on SageMaker and chained with Lambda functions in Step Functions, with monitoring</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2022/06/18/imbalanced-text-data-classification.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-imbalanced-text-data-classification.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Imbalanced Sentiment Classification on IMDB Reviews</h3>
-						<div>Two notebooks work through imbalanced classification on IMDB data</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2022/04/30/predict-bike-sharing-demand-with-autogluon.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-predict-bike-sharing-demand-with-autogluon.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Bike Sharing Demand Forecast with AutoGluon</h3>
-						<div>AutoGluon baseline, then added features and tuned hyperparameters, submitted to Kaggle</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics cv">
@@ -769,6 +455,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all software robotics">
 				<a href="/software/2022/04/16/cppnd-route-planning-project.html" class="blogList wow fadeInUp">
@@ -784,35 +472,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all software">
-				<a href="/software/2022/04/15/cppnd-system-monitor.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-cppnd-system-monitor.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Linux System Monitor in C++ (htop-style)</h3>
-						<div>C++ classes read Linux process data and draw it with ncurses</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai ops">
-				<a href="/ai/2022/04/12/real-time-anomaly-detection.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-real-time-anomaly-detection.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Real-Time Anomaly Detection with Prometheus and Grafana</h3>
-						<div>An Isolation Forest is served next to Prometheus and Grafana, all under Docker Compose</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -829,6 +489,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2022/01/17/robond-p3-whereami.html" class="blogList wow fadeInUp">
@@ -843,6 +505,8 @@
 				</a>
 			</li>
 
+			
+			
 			
 
 			<li class="list-item" data-groups="all robotics cv">
@@ -859,6 +523,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2021/12/24/robond-p1-gazebo.html" class="blogList wow fadeInUp">
@@ -874,110 +540,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai cv">
-				<a href="/ai/2021/11/18/bdev-carnd-traffic-sign-classifier-project.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-bdev-carnd-traffic-sign-classifier-project.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>German Traffic Sign Classifier with CNNs and TensorFlow Lite</h3>
-						<div>Convolutional networks and transfer learning on the German Traffic Sign dataset, exported to TensorFlow Lite</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all ai cv">
-				<a href="/ai/2021/11/18/bdev-ai-ml-dl-cv.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-bdev-ai-ml-dl-cv.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>AI, Machine Learning and Computer Vision Examples</h3>
-						<div>Notebooks and scripts on classification, GANs, style transfer, OCR, document scanning, tracking and image filters</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai software">
-				<a href="/ai/2021/11/04/bdev-abalone-ring-prediction.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-bdev-abalone-ring-prediction.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Abalone Ring Prediction – Regression with a Streamlit App</h3>
-						<div>Data exploration and a scikit-learn regression model served in a Streamlit app</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all cv physical-ai">
-				<a href="/cv/2021/09/12/selfdrivingcars-lanelinesdetector.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-selfdrivingcars-lanelinesdetector.jpg" alt="Blog Desc">
-						<span>cv</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Lane Line Detection for Self-Driving Cars</h3>
-						<div>Colour selection, region masking, Canny edges and Hough transforms</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv">
-				<a href="/ai/2021/08/02/dog-breed-classifier.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-dog-breed-classifier.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Dog Breed Classifier with Transfer Learning</h3>
-						<div>Face and dog detectors followed by a CNN trained with transfer learning on 133 breeds</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai software">
-				<a href="/ai/2021/07/12/disaster-response-project.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-disaster-response-project.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Disaster Response Message Classifier with a Web Dashboard</h3>
-						<div>An ETL pipeline and an NLP machine learning pipeline feed a Flask app with charts</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2021/06/05/chicago-crime-analysis.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-chicago-crime-analysis.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Chicago Crime Analysis with CRISP-DM</h3>
-						<div>A notebook follows CRISP-DM on the city's open data, backed by a database and helper classes</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -994,6 +557,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics">
 				<a href="/robotics/2020/11/21/hector-gazebo-plugins.html" class="blogList wow fadeInUp">
@@ -1008,6 +573,8 @@
 				</a>
 			</li>
 
+			
+			
 			
 
 			<li class="list-item" data-groups="all robotics cv">
@@ -1024,6 +591,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics cv">
 				<a href="/robotics/2020/11/02/realsense-gazebo-plugin.html" class="blogList wow fadeInUp">
@@ -1038,6 +607,8 @@
 				</a>
 			</li>
 
+			
+			
 			
 
 			<li class="list-item" data-groups="all robotics ai cv">
@@ -1054,6 +625,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all robotics cv">
 				<a href="/robotics/2020/09/22/jetbot-diff-drive.html" class="blogList wow fadeInUp">
@@ -1069,20 +642,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai cv software">
-				<a href="/ai/2020/09/13/cv-web-app-digit.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-cv-web-app-digit.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Draw-a-Digit Recognizer with Streamlit</h3>
-						<div>The user draws on a canvas and OpenCV runs an ONNX model that returns the digit and confidence</div>
-					</div>
-				</a>
-			</li>
-
+			
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -1099,20 +659,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all ai ops">
-				<a href="/ai/2020/09/03/tensorflowservingexample.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-tensorflowservingexample.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Model Serving with TensorFlow Serving and Docker</h3>
-						<div>A Fashion-MNIST model is saved, served from a Docker container and queried by a test client</div>
-					</div>
-				</a>
-			</li>
-
+			
 			
 
 			<li class="list-item" data-groups="all robotics">
@@ -1129,215 +676,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all cv ai">
-				<a href="/cv/2020/08/22/visualdatasetbuilder.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-visualdatasetbuilder.jpg" alt="Blog Desc">
-						<span>cv</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Visual Dataset Builder for Cameras and Video</h3>
-						<div>A script saves frames from a webcam or video, manually or at intervals, with size and colour set in XML</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all cv">
-				<a href="/cv/2020/08/20/cameracalibration.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-cameracalibration.jpg" alt="Blog Desc">
-						<span>cv</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Monocular Camera Calibration with OpenCV</h3>
-						<div>Chessboard images are processed with OpenCV and the parameters saved to a file, configured through XML</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv embedded">
-				<a href="/ai/2020/06/28/objectdetection-ssd-tfod-api.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-objectdetection-ssd-tfod-api.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>SSD MobileNet Detector for Jetson Nano (TensorFlow Object Detection API)</h3>
-						<div>Annotate, train on Google Colab, optimise with TensorRT and test on a Jetson Nano</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv">
-				<a href="/ai/2020/06/17/objectdetection-retinanet.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-objectdetection-retinanet.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Custom Object Detector with RetinaNet</h3>
-						<div>Notebooks to train RetinaNet on a custom image set</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv software">
-				<a href="/ai/2020/06/14/a-digit-recognizer.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-a-digit-recognizer.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Digit Recognizer Web App (Flask + ONNX)</h3>
-						<div>A Flask server runs an ONNX model, with OpenCV preparing the drawing</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv">
-				<a href="/ai/2020/06/04/facialmaskdetector.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-facialmaskdetector.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Face Mask Detector with YOLOv3 and YOLOv4 (Darknet)</h3>
-						<div>Two YOLO versions trained in Darknet, with notebooks for Linux and Windows</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all software embedded">
-				<a href="/software/2020/05/21/ventilatorhmi.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-ventilatorhmi.jpg" alt="Blog Desc">
-						<span>software</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Ventilator HMI Example in Qt with Modbus TCP</h3>
-						<div>A PyQt5 client polls parameters from a Modbus TCP server and plots them</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai cv software">
-				<a href="/ai/2020/04/04/sars-cov-2-classifier.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-sars-cov-2-classifier.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>SARS-CoV-2 Image Classifier Web App</h3>
-						<div>A Keras InceptionV3 transfer learning model behind a Flask server with a JavaScript page</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all ai">
-				<a href="/ai/2019/11/16/retrain-varelaleaks-gpt-2.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-retrain-varelaleaks-gpt-2.jpg" alt="Blog Desc">
-						<span>ai</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Retraining GPT-2 for Spanish Conversation Text</h3>
-						<div>The 124M and 355M models are retrained on chat-style text and generate dialogue</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all cv">
-				<a href="/cv/2019/01/27/opencvpeoplecounter.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-opencvpeoplecounter.jpg" alt="Blog Desc">
-						<span>cv</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>People Counter with OpenCV Background Subtraction</h3>
-						<div>Background subtraction and image processing on video or a webcam</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all rl ai">
-				<a href="/rl/2019/01/06/reinforcement-learning.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-reinforcement-learning.jpg" alt="Blog Desc">
-						<span>rl</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Value Iteration on Frozen Lake</h3>
-						<div>A notebook solves Frozen Lake with value iteration</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all embedded software">
-				<a href="/embedded/2018/09/09/frdmk64f-webcontroller.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-frdmk64f-webcontroller.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Web HMI for Relay Timers on the FRDM-K64F</h3>
-						<div>An embedded HTTP server serves a jQuery page, with relay timer and sensor threads</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all embedded software">
-				<a href="/embedded/2017/12/24/ucamdemo.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-ucamdemo.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Java Desktop UI for the 4D Systems uCAM-II</h3>
-						<div>A Java application talks to the camera over serial and shows the result</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2017/12/24/edx.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-edx.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Real-Time Bluetooth Networks Labs (MSP432)</h3>
-						<div>Course labs that build a small RTOS and a fitness-device application on the TI MSP432</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all ai robotics">
@@ -1354,35 +693,619 @@
 			</li>
 
 			
+			
+			
 
-			<li class="list-item" data-groups="all software cv">
-				<a href="/software/2017/12/24/codeblocksprojects.html" class="blogList wow fadeInUp">
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2026/12/25/ai-agent-with-tabpfn.html" class="blogList wow fadeInUp">
 					<div class="blogList-img">
-						<img src="/assets/images/thumb-codeblocksprojects.jpg" alt="Blog Desc">
-						<span>software</span>
+						<img src="/assets/images/thumb-ai-agent-with-tabpfn.jpg" alt="Blog Desc">
+						<span>ai</span>
 					</div>
 					<div class="blogList-desc">
-						<h3>C and C++ Exercises in Code::Blocks</h3>
-						<div>Small C and C++ programs, including a FIFO buffer test</div>
+						<h3>Tabular Predictions with TabPFN – Classification, Regression and Forecasting</h3>
+						<div>Three notebooks apply TabPFN to public datasets: smoking status, concrete strength and monthly temperature</div>
 					</div>
 				</a>
 			</li>
 
 			
+			
+			
 
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2017/12/24/altiumprojects.html" class="blogList wow fadeInUp">
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2026/12/16/qwen2-5-0-5b-abliteration.html" class="blogList wow fadeInUp">
 					<div class="blogList-img">
-						<img src="/assets/images/thumb-altiumprojects.jpg" alt="Blog Desc">
-						<span>embedded</span>
+						<img src="/assets/images/thumb-qwen2-5-0-5b-abliteration.jpg" alt="Blog Desc">
+						<span>ai</span>
 					</div>
 					<div class="blogList-desc">
-						<h3>PCB Designs in Altium Designer</h3>
-						<div>Altium Designer projects: a 555 timer example, an ISL6236A board and a retail board</div>
+						<h3>Abliteration Study on Qwen2.5-0.5B with a Gradio Comparison</h3>
+						<div>The refusal direction is estimated from activations, removed from the weights and the original and edited models are compared side by side</div>
 					</div>
 				</a>
 			</li>
 
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software ops">
+				<a href="/ai/2026/10/09/stock-market-screener.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-stock-market-screener.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>AI Premarket Report with Two Claude Models</h3>
+						<div>A scanner builds one data packet; one model analyses, a second challenges it blind, then the views are merged and delivered</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ops ai">
+				<a href="/ops/2026/09/15/databricksmlops.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-databricksmlops.jpg" alt="Blog Desc">
+						<span>ops</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>MLOps Pipeline on Databricks with MLflow and Unity Catalog</h3>
+						<div>scikit-learn and XGBoost models are registered in Unity Catalog and run by Lakeflow Jobs deployed with Asset Bundles</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software ops">
+				<a href="/ai/2026/09/07/flashycardy.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-flashycardy.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>FlashyCardy – Flashcard Web App with AI Generation and Subscriptions</h3>
+						<div>A Next.js app with sign-in, a PostgreSQL database, paid plans and AI card generation, deployed on Vercel</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv ops">
+				<a href="/cloud/2026/01/04/blip-redis.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/blog-banner-blip.jpg" alt="Blog Desc">
+						<span>cloud</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Image Captioning at Scale – Building Smart AI Inference with BLIP and Redis</h3>
+						<div>Discover how to build production-ready AI applications using image captioning, intelligent caching, and cloud deployment to create fast, efficient intelligent systems.</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai ops">
+				<a href="/ai/2024/09/22/starbucks-capstone-aws-ml-engineer.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-starbucks-capstone-aws-ml-engineer.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Predicting Customer Offer Events (Starbucks Capstone)</h3>
+						<div>Data preparation, an XGBoost baseline, a SageMaker tuning job and deployment</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ops ai">
+				<a href="/ops/2024/06/09/datasciencecontainer.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-datasciencecontainer.jpg" alt="Blog Desc">
+						<span>ops</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Reusable Data Science Container with Docker Compose</h3>
+						<div>A dev container built with Dockerfile or Docker Compose, with the common data science libraries</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software">
+				<a href="/ai/2024/05/10/homematch-personalizedrealstateagent.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-homematch-personalizedrealstateagent.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>HomeMatch – Personalized Real Estate Agent with LangChain</h3>
+						<div>Listings are generated and stored in a vector database, then retrieved and rewritten around the buyer's preferences</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2024/05/10/applylighweightfine-tunningtoafoundationmodel.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-applylighweightfine-tunningtoafoundationmodel.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>LoRA Fine-Tuning of GPT-2 for Sequence Classification</h3>
+						<div>Parameter-efficient fine-tuning with Hugging Face PEFT, comparing the model before and after</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv software">
+				<a href="/ai/2024/05/10/aiphotoeditingwithinpainting.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-aiphotoeditingwithinpainting.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>AI Photo Editing with Segment Anything and Inpainting</h3>
+						<div>The user clicks on the subject, Meta's SAM builds a mask and a text-guided inpainting model fills the rest</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software">
+				<a href="/ai/2024/05/06/youtubetranscripttopresentation.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-youtubetranscripttopresentation.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>YouTube Transcript to Slide Deck with LangChain</h3>
+						<div>The transcript is processed by an OpenAI model through LangChain and written into slide templates</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software">
+				<a href="/ai/2023/11/05/build-your-own-custom-chatbot.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-build-your-own-custom-chatbot.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Custom Knowledge-Base Chatbot with OpenAI Embeddings and Gradio</h3>
+						<div>Rows of a NYC food-scrap drop-off dataset are embedded, the closest ones are retrieved and added to the prompt</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai ops cv">
+				<a href="/ai/2023/11/03/operationalizing-an-aws-ml-project.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-operationalizing-an-aws-ml-project.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Operationalizing an Image Classifier on AWS</h3>
+						<div>Tuned and trained on SageMaker and on EC2, invoked through Lambda, with attention to security and cost</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv ops">
+				<a href="/ai/2023/10/26/fingers-classification-aws-sagemaker.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-fingers-classification-aws-sagemaker.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Finger-Counting Classifier on AWS SageMaker</h3>
+						<div>VGG16 fine-tuned in PyTorch with hyperparameter tuning, profiling and debugging, then deployed to an endpoint</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2023/02/04/recommendersystem.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-recommendersystem.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Movie Recommender Data Preparation (Two-Tower)</h3>
+						<div>Feature engineering on MovieLens-style ratings, the first step towards a TensorFlow two-tower model</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv ops">
+				<a href="/ai/2022/09/18/sagemaker-image-classifier.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-sagemaker-image-classifier.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Image Classification Workflow with SageMaker and Step Functions</h3>
+						<div>A classifier is deployed on SageMaker and chained with Lambda functions in Step Functions, with monitoring</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2022/06/18/imbalanced-text-data-classification.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-imbalanced-text-data-classification.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Imbalanced Sentiment Classification on IMDB Reviews</h3>
+						<div>Two notebooks work through imbalanced classification on IMDB data</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2022/04/30/predict-bike-sharing-demand-with-autogluon.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-predict-bike-sharing-demand-with-autogluon.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Bike Sharing Demand Forecast with AutoGluon</h3>
+						<div>AutoGluon baseline, then added features and tuned hyperparameters, submitted to Kaggle</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai ops">
+				<a href="/ai/2022/04/12/real-time-anomaly-detection.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-real-time-anomaly-detection.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Real-Time Anomaly Detection with Prometheus and Grafana</h3>
+						<div>An Isolation Forest is served next to Prometheus and Grafana, all under Docker Compose</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv">
+				<a href="/ai/2021/11/18/bdev-carnd-traffic-sign-classifier-project.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-bdev-carnd-traffic-sign-classifier-project.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>German Traffic Sign Classifier with CNNs and TensorFlow Lite</h3>
+						<div>Convolutional networks and transfer learning on the German Traffic Sign dataset, exported to TensorFlow Lite</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv">
+				<a href="/ai/2021/11/18/bdev-ai-ml-dl-cv.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-bdev-ai-ml-dl-cv.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>AI, Machine Learning and Computer Vision Examples</h3>
+						<div>Notebooks and scripts on classification, GANs, style transfer, OCR, document scanning, tracking and image filters</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software">
+				<a href="/ai/2021/11/04/bdev-abalone-ring-prediction.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-bdev-abalone-ring-prediction.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Abalone Ring Prediction – Regression with a Streamlit App</h3>
+						<div>Data exploration and a scikit-learn regression model served in a Streamlit app</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv">
+				<a href="/ai/2021/08/02/dog-breed-classifier.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-dog-breed-classifier.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Dog Breed Classifier with Transfer Learning</h3>
+						<div>Face and dog detectors followed by a CNN trained with transfer learning on 133 breeds</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai software">
+				<a href="/ai/2021/07/12/disaster-response-project.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-disaster-response-project.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Disaster Response Message Classifier with a Web Dashboard</h3>
+						<div>An ETL pipeline and an NLP machine learning pipeline feed a Flask app with charts</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2021/06/05/chicago-crime-analysis.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-chicago-crime-analysis.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Chicago Crime Analysis with CRISP-DM</h3>
+						<div>A notebook follows CRISP-DM on the city's open data, backed by a database and helper classes</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv software">
+				<a href="/ai/2020/09/13/cv-web-app-digit.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-cv-web-app-digit.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Draw-a-Digit Recognizer with Streamlit</h3>
+						<div>The user draws on a canvas and OpenCV runs an ONNX model that returns the digit and confidence</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai ops">
+				<a href="/ai/2020/09/03/tensorflowservingexample.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-tensorflowservingexample.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Model Serving with TensorFlow Serving and Docker</h3>
+						<div>A Fashion-MNIST model is saved, served from a Docker container and queried by a test client</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all cv ai">
+				<a href="/cv/2020/08/22/visualdatasetbuilder.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-visualdatasetbuilder.jpg" alt="Blog Desc">
+						<span>cv</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Visual Dataset Builder for Cameras and Video</h3>
+						<div>A script saves frames from a webcam or video, manually or at intervals, with size and colour set in XML</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv embedded">
+				<a href="/ai/2020/06/28/objectdetection-ssd-tfod-api.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-objectdetection-ssd-tfod-api.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>SSD MobileNet Detector for Jetson Nano (TensorFlow Object Detection API)</h3>
+						<div>Annotate, train on Google Colab, optimise with TensorRT and test on a Jetson Nano</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv">
+				<a href="/ai/2020/06/17/objectdetection-retinanet.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-objectdetection-retinanet.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Custom Object Detector with RetinaNet</h3>
+						<div>Notebooks to train RetinaNet on a custom image set</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv software">
+				<a href="/ai/2020/06/14/a-digit-recognizer.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-a-digit-recognizer.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Digit Recognizer Web App (Flask + ONNX)</h3>
+						<div>A Flask server runs an ONNX model, with OpenCV preparing the drawing</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv">
+				<a href="/ai/2020/06/04/facialmaskdetector.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-facialmaskdetector.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Face Mask Detector with YOLOv3 and YOLOv4 (Darknet)</h3>
+						<div>Two YOLO versions trained in Darknet, with notebooks for Linux and Windows</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai cv software">
+				<a href="/ai/2020/04/04/sars-cov-2-classifier.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-sars-cov-2-classifier.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>SARS-CoV-2 Image Classifier Web App</h3>
+						<div>A Keras InceptionV3 transfer learning model behind a Flask server with a JavaScript page</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all ai">
+				<a href="/ai/2019/11/16/retrain-varelaleaks-gpt-2.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-retrain-varelaleaks-gpt-2.jpg" alt="Blog Desc">
+						<span>ai</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Retraining GPT-2 for Spanish Conversation Text</h3>
+						<div>The 124M and 355M models are retrained on chat-style text and generate dialogue</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all rl ai">
+				<a href="/rl/2019/01/06/reinforcement-learning.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-reinforcement-learning.jpg" alt="Blog Desc">
+						<span>rl</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Value Iteration on Frozen Lake</h3>
+						<div>A notebook solves Frozen Lake with value iteration</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
 			
 
 			<li class="list-item" data-groups="all ai">
@@ -1399,35 +1322,109 @@
 			</li>
 
 			
+			
+			
 
-			<li class="list-item" data-groups="all embedded software">
-				<a href="/embedded/2016/10/29/dragonboardtest.html" class="blogList wow fadeInUp">
+			<li class="list-item" data-groups="all software ops">
+				<a href="/software/2026/07/14/momentum-signal-trading.html" class="blogList wow fadeInUp">
 					<div class="blogList-img">
-						<img src="/assets/images/thumb-dragonboardtest.jpg" alt="Blog Desc">
-						<span>embedded</span>
+						<img src="/assets/images/thumb-momentum-signal-trading.jpg" alt="Blog Desc">
+						<span>software</span>
 					</div>
 					<div class="blogList-desc">
-						<h3>Android Test App for the DragonBoard 410c Course</h3>
-						<div>A minimal Android application</div>
+						<h3>Momentum ETF Rotation – Research, Backtest and Live Trading</h3>
+						<div>Ranks ETFs by trailing momentum, holds the top ones and rotates monthly, with circuit breakers, audit logs and an approval gate</div>
 					</div>
 				</a>
 			</li>
 
 			
+			
+			
 
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2015/04/05/kinetis-design-studio-examples.html" class="blogList wow fadeInUp">
+			<li class="list-item" data-groups="all ops software">
+				<a href="/ops/2025/01/20/aws-travel-static-webpage.html" class="blogList wow fadeInUp">
 					<div class="blogList-img">
-						<img src="/assets/images/thumb-kinetis-design-studio-examples.jpg" alt="Blog Desc">
-						<span>embedded</span>
+						<img src="/assets/images/thumb-aws-travel-static-webpage.jpg" alt="Blog Desc">
+						<span>ops</span>
 					</div>
 					<div class="blogList-desc">
-						<h3>RGB LED Example in Kinetis Design Studio</h3>
-						<div>An RGB LED project using Processor Expert generated drivers</div>
+						<h3>Static Website on AWS with S3 and CloudFront</h3>
+						<div>Files are stored in an S3 bucket configured for web hosting and served through the CloudFront CDN</div>
 					</div>
 				</a>
 			</li>
 
+			
+			
+			
+
+			<li class="list-item" data-groups="all cv physical-ai">
+				<a href="/cv/2021/09/12/selfdrivingcars-lanelinesdetector.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-selfdrivingcars-lanelinesdetector.jpg" alt="Blog Desc">
+						<span>cv</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Lane Line Detection for Self-Driving Cars</h3>
+						<div>Colour selection, region masking, Canny edges and Hough transforms</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all cv">
+				<a href="/cv/2020/08/20/cameracalibration.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-cameracalibration.jpg" alt="Blog Desc">
+						<span>cv</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Monocular Camera Calibration with OpenCV</h3>
+						<div>Chessboard images are processed with OpenCV and the parameters saved to a file, configured through XML</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all cv">
+				<a href="/cv/2019/01/27/opencvpeoplecounter.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-opencvpeoplecounter.jpg" alt="Blog Desc">
+						<span>cv</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>People Counter with OpenCV Background Subtraction</h3>
+						<div>Background subtraction and image processing on video or a webcam</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software cv">
+				<a href="/software/2017/12/24/codeblocksprojects.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-codeblocksprojects.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>C and C++ Exercises in Code::Blocks</h3>
+						<div>Small C and C++ programs, including a FIFO buffer test</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
 			
 
 			<li class="list-item" data-groups="all cv">
@@ -1444,50 +1441,7 @@
 			</li>
 
 			
-
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2015/04/04/frdm-k64f-rtx-example.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-frdm-k64f-rtx-example.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>Keil RTX Blinky on the FRDM-K64F</h3>
-						<div>A CMSIS-RTOS thread blinks an LED</div>
-					</div>
-				</a>
-			</li>
-
 			
-
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2014/11/01/selfissh.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-selfissh.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>SELFiSSH – Solar-Powered Data Acquisition Board</h3>
-						<div>An ATmega168 board with solar charging, LiPo backup, RS-232 and daisy-chain connectors</div>
-					</div>
-				</a>
-			</li>
-
-			
-
-			<li class="list-item" data-groups="all embedded">
-				<a href="/embedded/2014/11/01/iso485.html" class="blogList wow fadeInUp">
-					<div class="blogList-img">
-						<img src="/assets/images/thumb-iso485.jpg" alt="Blog Desc">
-						<span>embedded</span>
-					</div>
-					<div class="blogList-desc">
-						<h3>ISO485 – Galvanically Isolated USB to RS-485 Board</h3>
-						<div>A two-layer Eagle design with galvanic isolation, Gerbers and bill of materials</div>
-					</div>
-				</a>
-			</li>
-
 			
 
 			<li class="list-item" data-groups="all software cv">
@@ -1504,6 +1458,195 @@
 			</li>
 
 			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2026/01/06/neurosky.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/blog-neurosky.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Real-Time EEG Data Acquisition with NeuroSky LabVIEW Driver</h3>
+						<div>Comprehensive LabVIEW-based driver and application for real-time brain wave monitoring and EEG data acquisition using the NeuroSky Mindwave Mobile headset.</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software embedded">
+				<a href="/software/2020/05/21/ventilatorhmi.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-ventilatorhmi.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Ventilator HMI Example in Qt with Modbus TCP</h3>
+						<div>A PyQt5 client polls parameters from a Modbus TCP server and plots them</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded software">
+				<a href="/embedded/2018/09/09/frdmk64f-webcontroller.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-frdmk64f-webcontroller.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Web HMI for Relay Timers on the FRDM-K64F</h3>
+						<div>An embedded HTTP server serves a jQuery page, with relay timer and sensor threads</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded software">
+				<a href="/embedded/2017/12/24/ucamdemo.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-ucamdemo.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Java Desktop UI for the 4D Systems uCAM-II</h3>
+						<div>A Java application talks to the camera over serial and shows the result</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2017/12/24/edx.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-edx.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Real-Time Bluetooth Networks Labs (MSP432)</h3>
+						<div>Course labs that build a small RTOS and a fitness-device application on the TI MSP432</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2017/12/24/altiumprojects.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-altiumprojects.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>PCB Designs in Altium Designer</h3>
+						<div>Altium Designer projects: a 555 timer example, an ISL6236A board and a retail board</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded software">
+				<a href="/embedded/2016/10/29/dragonboardtest.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-dragonboardtest.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Android Test App for the DragonBoard 410c Course</h3>
+						<div>A minimal Android application</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2015/04/05/kinetis-design-studio-examples.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-kinetis-design-studio-examples.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>RGB LED Example in Kinetis Design Studio</h3>
+						<div>An RGB LED project using Processor Expert generated drivers</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2015/04/04/frdm-k64f-rtx-example.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-frdm-k64f-rtx-example.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Keil RTX Blinky on the FRDM-K64F</h3>
+						<div>A CMSIS-RTOS thread blinks an LED</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2014/11/01/selfissh.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-selfissh.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>SELFiSSH – Solar-Powered Data Acquisition Board</h3>
+						<div>An ATmega168 board with solar charging, LiPo backup, RS-232 and daisy-chain connectors</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all embedded">
+				<a href="/embedded/2014/11/01/iso485.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-iso485.jpg" alt="Blog Desc">
+						<span>embedded</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>ISO485 – Galvanically Isolated USB to RS-485 Board</h3>
+						<div>A two-layer Eagle design with galvanic isolation, Gerbers and bill of materials</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
 
 			<li class="list-item" data-groups="all embedded software">
 				<a href="/embedded/2014/06/29/svx9000-gui.html" class="blogList wow fadeInUp">
@@ -1519,6 +1662,8 @@
 			</li>
 
 			
+			
+			
 
 			<li class="list-item" data-groups="all embedded software">
 				<a href="/embedded/2014/04/21/xively-labview-example.html" class="blogList wow fadeInUp">
@@ -1529,6 +1674,74 @@
 					<div class="blogList-desc">
 						<h3>IoT Data Publishing from LabVIEW to Xively</h3>
 						<div>A LabVIEW VI authenticates and posts data as JSON over REST</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software">
+				<a href="/software/2026/10/30/kc-midtrader-ninjatrader.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-kc-midtrader-ninjatrader.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>KC Mid Trader – Keltner Midline Order Indicator for NinjaTrader 8</h3>
+						<div>An indicator adds Buy and Sell controls to Chart Trader that attach orders to the Keltner midline, with tick offsets and tracking</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software">
+				<a href="/software/2026/10/09/ibkr-simple-trading-bot.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-ibkr-trading-bot.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>IBKR Trading Bot – Scheduled Paper Trading with a Web and Desktop Dashboard</h3>
+						<div>A paper-trading bot for Interactive Brokers that screens the S&P 500, applies entry filters, manages stops and reports through a dashboard and Telegram.</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software">
+				<a href="/software/2023/10/28/unscramble-computer-science-problems.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-unscramble-computer-science-problems.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Call and Text Data Problems with Big O Analysis</h3>
+						<div>Five Python tasks with a run-time analysis of each solution</div>
+					</div>
+				</a>
+			</li>
+
+			
+			
+			
+
+			<li class="list-item" data-groups="all software">
+				<a href="/software/2022/04/15/cppnd-system-monitor.html" class="blogList wow fadeInUp">
+					<div class="blogList-img">
+						<img src="/assets/images/thumb-cppnd-system-monitor.jpg" alt="Blog Desc">
+						<span>software</span>
+					</div>
+					<div class="blogList-desc">
+						<h3>Linux System Monitor in C++ (htop-style)</h3>
+						<div>C++ classes read Linux process data and draw it with ncurses</div>
 					</div>
 				</a>
 			</li>
